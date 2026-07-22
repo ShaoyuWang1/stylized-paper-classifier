@@ -1,0 +1,54 @@
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+/.claude/settings.local.json
+/.codex/
+/.superpowers/
+/AGENTS.md
+/CLAUDE.md
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
+
+# Paper corpus and generated data
+*.pdf
+/work/
+/papers/
+/metadata_v2/
+/results/
+/results_v2/
+/exports/
+/reports/
+
+# Runtime state
+/status/
+/logs/
+*.log
+*.tmp
+
+# Local evaluations, backups, and browser captures
+/audit/
+/archive/
+/docs/history/
+/docs/operations/
+
+# Stray artifact retained only in archive
+/-.*
